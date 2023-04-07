@@ -8,3 +8,10 @@ Though development mostly happens at the start of the year, contributions, be th
 
 
 ***
+
+
+### Autoloads
+* [Global](https://github.com/moraguma/GamutoWare/wiki/Global)
+* [GlobalCamera](https://github.com/moraguma/GamutoWare/wiki/GlobalCamera)
+* [NotificationCenter](https://github.com/moraguma/GamutoWare/wiki/NotificationCenter)
+* [SoundController](https://github.com/moraguma/GamutoWare/wiki/SoundController)
