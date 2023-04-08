@@ -11,6 +11,10 @@ The slides (in Portuguese) used in the lectures given in 2023 can be found [here
 
 ***
 
+### Making Minigames
+* [Minigame Ideas and Restriction](https://github.com/moraguma/GamutoWare/wiki/Minigame-Ideas-and-Restrictions)
+* [Minigame Structure](https://github.com/moraguma/GamutoWare/wiki/Minigame-Structure)
+* [Minigame Implementation](https://github.com/moraguma/GamutoWare/wiki/Minigame-Implementation)
 
 ### Autoloads
 * [Global](https://github.com/moraguma/GamutoWare/wiki/Global)
