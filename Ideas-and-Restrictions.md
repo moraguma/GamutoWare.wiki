@@ -22,4 +22,7 @@ There are a couple of restrictions placed on Gamutoware games:
 The controls must be the same between all games. As such, all games must be controlled through a combination of the commands "up", "right", "down", "left", and "action". These commands are implemented in Godot's InputMap as "cima", "direita", "baixo", "esquerda" and "acao", respectively.
 
 ### Time
-All minigames last exactly 6 seconds, and there is no way to finish a minigame sooner than that
+All minigames last exactly 6 seconds, and there is no way to finish a minigame sooner than that.
+
+### Licenses
+You should have the right to use all assets in your minigame. Make sure to check the license of every asset taken from the internet.
