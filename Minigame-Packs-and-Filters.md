@@ -5,12 +5,12 @@
 In Gamutoware, minigames are stored in packs and can be refined through filters. Minigame packs function as collections of minigames that can be selected and played in groups. Filters function as collections of minigames that will be taken out of a selection of multiple minigame packs. For example, consider the following packs and filters:
 
 ```
-var minigame_packs = {
+const minigame_packs = {
   "pack_1": ["minigame_1", "minigame_2"],
   "pack_2": ["minigame_3", "minigame_4", "minigame_5]"
 }
 
-var filters = {
+const filters = {
   "filter_1": ["minigame_2", "minigame_3"]
 } 
 ```
