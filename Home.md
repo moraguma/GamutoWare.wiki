@@ -6,6 +6,8 @@ Gamutoware is a collection of short, simple, and creative minigames built by man
 
 Though development mostly happens at the start of the year, contributions, be they new minigames or improvements to the game's core, are accepted throughout the whole year. This wiki aims to explain the structure of the game to facilitate the work of possible contributors. 
 
+The slides (in Portuguese) used in the lectures given in 2023 can be found [here](https://drive.google.com/drive/folders/1hAMGlnixH01gWt_WVX6mnZm703ESttDf?usp=sharing).
+
 
 ***
 
