@@ -16,6 +16,12 @@ The slides (in Portuguese) used in the lectures given in 2023 can be found [here
 * [Minigame Structure](https://github.com/moraguma/GamutoWare/wiki/Minigame-Structure)
 * [Minigame Implementation](https://github.com/moraguma/GamutoWare/wiki/Minigame-Implementation)
 
+### Game Core
+
+* [Minigame Packs and Filters](https://github.com/moraguma/GamutoWare/wiki/Minigame-Packs-and-Filters)
+* [Minigame Data](https://github.com/moraguma/GamutoWare/wiki/Minigame-Data)
+* [Minigame Loader](https://github.com/moraguma/GamutoWare/wiki/Minigame-Loader)
+
 ### Autoloads
 * [Global](https://github.com/moraguma/GamutoWare/wiki/Global)
 * [GlobalCamera](https://github.com/moraguma/GamutoWare/wiki/GlobalCamera)
