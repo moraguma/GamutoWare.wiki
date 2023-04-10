@@ -29,4 +29,4 @@ The slides (in Portuguese) used in the lectures given in 2023 can be found [here
 * [SoundController](https://github.com/moraguma/GamutoWare/wiki/SoundController)
 
 ### Contributing
-* [Implementing Minigames](https://github.com/moraguma/GamutoWare/wiki/_new)
+* [Implementing Minigames](https://github.com/moraguma/GamutoWare/wiki/Implementing-Minigames)
