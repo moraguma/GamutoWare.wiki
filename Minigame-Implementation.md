@@ -1,5 +1,3 @@
-# Minigame Implementation
-
 Minigames in **Gamutoware** must include specific signals and variables to interact correctly with the minigame loader. This page explains the basics of minigame implementation.
 
 ## MicrogameAsset
