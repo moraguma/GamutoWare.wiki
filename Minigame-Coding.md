@@ -1,25 +1,42 @@
-Minigames in Gamutoware must have certain signals and variables that will interact with the minigame loader. This page will explain the basics of minigame implementation.
+# Minigame Implementation
 
-## Resolution
+Minigames in **Gamutoware** must include specific signals and variables to interact correctly with the minigame loader. This page explains the basics of minigame implementation.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/63124011/230733790-315ba01d-e9b1-40a8-9605-f648bedd7824.png">
-</p>
-
-Minigames will be loaded with the resolution given by the WIDTH and HEIGHT constants and then scaled up to fit the screen. You can change these to any value, but the must maintain the aspect ratio of 16:9
-
-## Minigame Call
+## MicrogameAsset
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/63124011/230733860-2cbd223a-e29a-4446-abcb-ced820abcc74.png">
+  <img width="610" height="674" alt="MicrogameAsset Inspector" src="https://github.com/user-attachments/assets/303543d4-c04a-4556-9de0-9e41821eadd2" />
 </p>
 
-The default _ready() function uses NotificationCenter to display an explanation text at the start of a minigame. It is recommended that minigames change this text to provide a clue as to what the player should do once the minigame starts.
+### Cover
+Link a **450 x 450 px** PNG image to serve as the game cover.
+
+### Title
+Define the title of the game in both **Portuguese** and **English**.
+
+### Credits
+Set the creator's name and provide links to any third-party assets used.
+
+### Start Message
+Define the message that appears when the game starts. 
+The minigame calls the `NotificationCenter` to display this explanation text. It is highly recommended that minigames use this text to provide a clear clue about what the player should do.
+
+### Main Scene
+Link the `.tscn` file of the minigame's primary scene.
+
+### Screen Dimensions
+Minigames are loaded using the resolution defined by the `WIDTH` and `HEIGHT` constants and are then scaled up to fit the screen. You can change these values, but they **must maintain a 16:9 aspect ratio**.
+
+---
 
 ## Victory Conditions
 
 <p align="center">
-    <img width="899" height="477" alt="image" src="https://github.com/user-attachments/assets/3cb63299-b93d-4c5b-97fe-1858c5a86455" />
+    <img width="899" height="477" alt="Victory Conditions Code" src="https://github.com/user-attachments/assets/3cb63299-b93d-4c5b-97fe-1858c5a86455" />
 </p>
 
-The minigame loader will constantly listen to the win and lose signals in the minigame's script to determine whether the minigame has been won or lost. By default, the minigame will be lost. The functions register_win() and register_lose() can be called to change the won state of the minigame. At the end of the minigame time, either the last function called will determine whether the game was won or lost or, if neither function was ever called, the minigame will be lost.
+The minigame loader constantly listens for **win** and **lose** signals within the minigame’s script to determine the outcome. 
+
+* **Default State:** By default, the minigame state is set to **lost**. 
+* **Updating State:** The functions `register_win()` and `register_lose()` can be called to change the current state of the minigame. 
+* **Final Result:** When the minigame timer ends, the outcome is determined by the **last function called**. If neither function was ever called, the minigame will result in a loss.
